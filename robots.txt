@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin
+Disallow: /cart
+Disallow: /checkout
+Disallow: /dashboard
+Disallow: /wishlist
+Allow: /
+
+Sitemap: https://darkisback2.github.io/sitevault/sitemap.xml
